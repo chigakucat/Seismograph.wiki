@@ -1,1 +1,1 @@
-Welcome to the Seismograph wiki!
+Welcome to the Seismograph Program wiki!
