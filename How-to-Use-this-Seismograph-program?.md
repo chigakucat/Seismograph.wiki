@@ -18,7 +18,11 @@ $python2 ~/Seismograph/kasokudo.py >> ~/Seismograph/kasokudo.csv
 ```sh
 $crontab -e
 ```
-crontab -rと間違える事案が結構あるので要注意。
+でcrontabの設定を行う。crontab -rと間違える事案が結構あるので要注意（-rは削除）。
+基本的なcrontabの書き方については説明しない。ここでは以下のように書く。
+``` sh
+59 23 * * * sh ~/Seismograph/data_dump.sh
+```
 ## graphdraw_py3.py
 kasokudo_py3.pyで出てきたcsvファイルを整形作業した後、グラフ出力をするときに使うプログラムです。
 作業詳細は後述
