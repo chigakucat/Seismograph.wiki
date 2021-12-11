@@ -1,5 +1,15 @@
 # files
 ## kasokudo_py3.py
+加速度をただひたすら吐き出すプログラム。
+```sh
+python2 ~/Seismograph/kasokudo.py >> ~/Seismograph/kasokudo.csv 
+```
+とすると、kasokudo.csvに出力がただひたすら書き込まれます。
+
+ターミナルでそのまま実行すると、ターミナルにずらずらと
+```時間, x加速度, y加速度, z加速度, frame: , frame```
+が表示されます。frameは0から20刻みで増えていき、上限は10000です。加速度は約30Hz(1秒間に30回)で出力されます。
+
 ## data_dump.sh
 データを１日の終わりに日付付きのファイルに切り分けるプログラム。
 
@@ -10,13 +20,15 @@ $crontab -e
 ```
 crontab -rと間違える事案が結構あるので要注意。
 ## graphdraw_py3.py
+kasokudo_py3.pyで出てきたcsvファイルを整形作業した後、グラフ出力をするときに使うプログラムです。
+作業詳細は後述
 
 # old
 oldフォルダー内のプログラムは使用非推奨です。
 ## kasokudo_py2.py
 加速度をただひたすら吐き出すプログラム。
 ```sh
-python ~/Seismograph/kasokudo.py >> ~/Seismograph/kasokudo.csv 
+python2 ~/Seismograph/kasokudo.py >> ~/Seismograph/kasokudo.csv 
 ```
 とすると、kasokudo.csvに出力がただひたすら書き込まれます。 Python3だと想定通りに動かないので、Python3ではkasokudo_py3.pyを使用してください。
 
