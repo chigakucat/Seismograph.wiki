@@ -2,7 +2,7 @@
 ## kasokudo_py3.py
 加速度をただひたすら吐き出すプログラム。
 ```sh
-python2 ~/Seismograph/kasokudo.py >> ~/Seismograph/kasokudo.csv 
+$python2 ~/Seismograph/kasokudo.py >> ~/Seismograph/kasokudo.csv 
 ```
 とすると、kasokudo.csvに出力がただひたすら書き込まれます。
 
@@ -28,7 +28,7 @@ oldフォルダー内のプログラムは使用非推奨です。
 ## kasokudo_py2.py
 加速度をただひたすら吐き出すプログラム。
 ```sh
-python2 ~/Seismograph/kasokudo.py >> ~/Seismograph/kasokudo.csv 
+$python2 ~/Seismograph/kasokudo.py >> ~/Seismograph/kasokudo.csv 
 ```
 とすると、kasokudo.csvに出力がただひたすら書き込まれます。 Python3だと想定通りに動かないので、Python3ではkasokudo_py3.pyを使用してください。
 
