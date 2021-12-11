@@ -1,5 +1,5 @@
 # files
-##kasokudo_py3.py
+## kasokudo_py3.py
 ## data_dump.sh
 データを１日の終わりに日付付きのファイルに切り分けるプログラム。
 
